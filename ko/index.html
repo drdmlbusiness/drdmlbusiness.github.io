@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PocketHabit: 습관 루틴 트래커</title>
-<meta name="description" content="오래가는 습관 만들기 — 연속 기록 보호가 있는 습관 루틴 트래커, 구독 없음.">
+<title>PocketHabit – 안드로이드 습관 루틴 트래커 앱, 구독 없음</title>
+<meta name="description" content="연속 기록 보호, 홈 화면 위젯, 매일·매주·매월 습관을 지원하는 무료 안드로이드 습관 트래커. 계정도 구독도 필요 없어요.">
 <link rel="canonical" href="https://drdmlbusiness.github.io/ko/">
 <link rel="alternate" hreflang="de" href="https://drdmlbusiness.github.io/de/">
 <link rel="alternate" hreflang="en" href="https://drdmlbusiness.github.io/">
@@ -23,8 +23,8 @@
 <link rel="alternate" hreflang="x-default" href="https://drdmlbusiness.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PocketHabit">
-<meta property="og:title" content="PocketHabit: 습관 루틴 트래커">
-<meta property="og:description" content="오래가는 습관 만들기 — 연속 기록 보호가 있는 습관 루틴 트래커, 구독 없음.">
+<meta property="og:title" content="PocketHabit – 안드로이드 습관 루틴 트래커 앱, 구독 없음">
+<meta property="og:description" content="연속 기록 보호, 홈 화면 위젯, 매일·매주·매월 습관을 지원하는 무료 안드로이드 습관 트래커. 계정도 구독도 필요 없어요.">
 <meta property="og:url" content="https://drdmlbusiness.github.io/ko/">
 <meta property="og:image" content="https://drdmlbusiness.github.io/feature-ko.png">
 <meta property="og:image:width" content="1024">
@@ -54,6 +54,19 @@
   "inLanguage": "ko",
   "url": "https://drdmlbusiness.github.io/ko/",
   "image": "https://drdmlbusiness.github.io/feature-ko.png",
+  "screenshot": [
+    "https://drdmlbusiness.github.io/img/ko/pockethabit-today-habit-list-800.webp",
+    "https://drdmlbusiness.github.io/img/ko/pockethabit-streak-protection-800.webp",
+    "https://drdmlbusiness.github.io/img/ko/pockethabit-daily-weekly-monthly-habits-800.webp",
+    "https://drdmlbusiness.github.io/img/ko/pockethabit-monthly-statistics-800.webp",
+    "https://drdmlbusiness.github.io/img/ko/pockethabit-achievements-800.webp",
+    "https://drdmlbusiness.github.io/img/ko/pockethabit-color-themes-800.webp",
+    "https://drdmlbusiness.github.io/img/ko/pockethabit-home-screen-widgets-800.webp",
+    "https://drdmlbusiness.github.io/img/ko/pockethabit-reminders-800.webp",
+    "https://drdmlbusiness.github.io/img/ko/pockethabit-tear-off-calendar-quotes-800.webp",
+    "https://drdmlbusiness.github.io/img/ko/pockethabit-data-backup-export-800.webp",
+    "https://drdmlbusiness.github.io/img/ko/pockethabit-premium-one-time-purchase-800.webp"
+  ],
   "operatingSystem": "Android",
   "applicationCategory": "HealthApplication",
   "installUrl": "https://play.google.com/store/apps/details?id=com.drdml.pockethabit",
@@ -71,7 +84,7 @@
 </script>
 </head>
 <body>
-<main>
+<main id="top">
   <nav aria-label="Language">
     <a href="../de/" hreflang="de" lang="de">Deutsch</a>
     <a href="../" hreflang="en" lang="en">English</a>
@@ -88,21 +101,32 @@
     <a href="../tr/" hreflang="tr" lang="tr">Türkçe</a>
   </nav>
 
-  <img class="hero" src="../feature-ko.png" width="1024" height="500"
-       alt="PocketHabit – 오래가는 습관 만들기 — 연속 기록 보호가 있는 습관 루틴 트래커, 구독 없음.">
-
-  <h1>PocketHabit: 습관 루틴 트래커</h1>
-  <p class="lead">오래가는 습관 만들기 — 연속 기록 보호가 있는 습관 루틴 트래커, 구독 없음.</p>
-  <a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=ko&amp;utm_source=website&amp;utm_campaign=site_ko">Google Play</a>
+  <header class="hero">
+    <img src="../feature-ko.webp" width="1024" height="500" fetchpriority="high"
+         alt="PocketHabit – 오래가는 습관 만들기 — 연속 기록 보호가 있는 습관 루틴 트래커, 구독 없음.">
+    <h1>PocketHabit: 습관 루틴 트래커</h1>
+    <p class="lead">오래가는 습관 만들기 — 연속 기록 보호가 있는 습관 루틴 트래커, 구독 없음.</p>
+    <a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=ko&amp;utm_source=website&amp;utm_campaign=site_ko"><img src="../img/pockethabit-icon-96.webp" width="44" height="44" alt=""><span>Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></a>
+  </header>
 
   <div class="intro">
     <p>더 좋은 습관을 만들고 싶은데 바쁜 일상이 자꾸 발목을 잡나요? PocketHabit은 완벽하지 않아도 괜찮다고 말해 주는 습관 트래커예요. 매일의 루틴을 가볍게 기록하고 꾸준함을 쌓아 보세요.</p>
   </div>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>처음 시작하는 분을 위해</h2>
     <p>복잡한 설정도, 계정도, 구독도 필요 없어요. 앱을 열고 첫 습관을 추가하면 바로 시작할 수 있어요. 짧은 안내를 따라가면 1분 안에 준비가 끝나요.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/ko/pockethabit-today-habit-list-400.webp"
+          srcset="../img/ko/pockethabit-today-habit-list-400.webp 400w, ../img/ko/pockethabit-today-habit-list-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 스크린샷: 일부를 체크한 매일 습관 목록과 39일 연속 기록">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>완벽한 사람은 없어요</h2>
     <p>PocketHabit만의 연속 기록 보호는 진짜 변화에는 시간이 걸린다는 걸 알아요. 하루를 놓쳐도 연속 기록이 바로 끊기지 않아요 – 다시 궤도에 오를 수 있는 여유가 있으니까요. 얼마나 엄격하게 할지는 직접 정하세요:</p>
     <ul>
@@ -111,15 +135,33 @@
       <li>보통: 14일당 놓친 날 1일</li>
       <li>어려움: 한 달에 놓친 날 1일</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/ko/pockethabit-streak-protection-400.webp"
+          srcset="../img/ko/pockethabit-streak-protection-400.webp 400w, ../img/ko/pockethabit-streak-protection-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 스크린샷: 연속 기록 보호 단계 선택 – 입문, 쉬움, 보통, 어려움">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>홈 화면 위젯</h2>
     <ul>
       <li>오늘: 앱을 열지 않고 홈 화면에서 바로 오늘 할 습관을 체크</li>
       <li>진행 상황 (프리미엄): 연속 기록, 보호일, 최근 7일, 다음 업적을 한눈에</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/ko/pockethabit-home-screen-widgets-400.webp"
+          srcset="../img/ko/pockethabit-home-screen-widgets-400.webp 400w, ../img/ko/pockethabit-home-screen-widgets-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 스크린샷: 안드로이드 홈 화면의 “오늘”과 “진행 상황” 위젯">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>모든 습관을 하나의 앱에서</h2>
     <p>매일의 루틴, 매주의 할 일, 매월의 목표까지 – PocketHabit이 모두 관리해요:</p>
     <ul>
@@ -127,35 +169,98 @@
       <li>매주: 원하는 요일 선택</li>
       <li>매월: 고정 날짜 또는 “매월 둘째 주 월요일” 같은 설정</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/ko/pockethabit-daily-weekly-monthly-habits-400.webp"
+          srcset="../img/ko/pockethabit-daily-weekly-monthly-habits-400.webp 400w, ../img/ko/pockethabit-daily-weekly-monthly-habits-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 스크린샷: 고른 요일의 매주 습관과 ‘매월 둘째 월요일’ 같은 매월 습관">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>나에게 맞는 알림</h2>
     <p>습관마다 알림을 따로 설정하는 대신 하루 한 번 기본 알림을 켤 수 있어요. 시간을 따로 정하고 싶다면 습관마다 개별 알림도 설정할 수 있어요.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/ko/pockethabit-reminders-400.webp"
+          srcset="../img/ko/pockethabit-reminders-400.webp 400w, ../img/ko/pockethabit-reminders-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 스크린샷: 습관 알림과 기본 알림 시간">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>동기를 주는 통계</h2>
     <p>이번 주와 이번 달의 기록을 한눈에 확인하세요. 상세 화면에서는 완료 히트맵, 완료율, 개인 최고 연속 기록을 볼 수 있어요.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/ko/pockethabit-monthly-statistics-400.webp"
+          srcset="../img/ko/pockethabit-monthly-statistics-400.webp 400w, ../img/ko/pockethabit-monthly-statistics-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 스크린샷: 날마다 색으로 표시한 달력과 월간 달성률">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>계속 나아가게 하는 업적</h2>
     <p>37개의 업적이 성장을 축하해 줘요. 첫 7일 연속 기록, 완벽한 한 주와 한 달, 그리고 쉬었다가 다시 시작하는 재도전까지. 획득한 배지는 친구와 공유할 수 있어요.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/ko/pockethabit-achievements-400.webp"
+          srcset="../img/ko/pockethabit-achievements-400.webp 400w, ../img/ko/pockethabit-achievements-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 스크린샷: 연속 기록과 완료 횟수 배지가 있는 업적 진열장">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>매일 받는 동기 부여</h2>
     <p>하루는 일력의 새 페이지로 시작해요. 계속 나아가게 도와줄 240개의 짧은 한마디 중 하나예요.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/ko/pockethabit-tear-off-calendar-quotes-400.webp"
+          srcset="../img/ko/pockethabit-tear-off-calendar-quotes-400.webp 400w, ../img/ko/pockethabit-tear-off-calendar-quotes-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 스크린샷: 오늘 날짜와 짧은 한마디가 적힌 일력 한 장">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>나만의 앱, 나만의 스타일</h2>
     <p>여러 컬러 테마 중에서 고르고, 다크 모드와 라이트 모드를 전환할 수 있어요.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/ko/pockethabit-color-themes-400.webp"
+          srcset="../img/ko/pockethabit-color-themes-400.webp 400w, ../img/ko/pockethabit-color-themes-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 스크린샷: 세 가지 색상 테마로 본 요일별 개요">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>내 데이터는 내가 관리</h2>
     <ul>
       <li>습관을 백업 파일로 내보내고 새 휴대폰에서 복원</li>
       <li>습관을 보관함에서 잠시 멈춰도 통계는 그대로 유지</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/ko/pockethabit-data-backup-export-400.webp"
+          srcset="../img/ko/pockethabit-data-backup-export-400.webp 400w, ../img/ko/pockethabit-data-backup-export-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 스크린샷: 데이터 내보내기, 가져오기, 초기화가 있는 설정 화면">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>프리미엄: 한 번 결제로 평생 이용</h2>
     <p>구독도, 월 요금도 없어요. 한 번 업그레이드하면 계속 누릴 수 있어요:</p>
     <ul>
@@ -166,6 +271,31 @@
       <li>광고 시청 없이 연속 기록 보호</li>
       <li>앞으로 나올 프리미엄 기능 모두 포함</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/ko/pockethabit-premium-one-time-purchase-400.webp"
+          srcset="../img/ko/pockethabit-premium-one-time-purchase-400.webp 400w, ../img/ko/pockethabit-premium-one-time-purchase-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 스크린샷: 한 번 결제하는 프리미엄과 그 혜택">
+   </figure>
+  </section>
+  <section class="card faq">
+    <h2>자주 묻는 질문</h2>
+    <h3>PocketHabit은 무료인가요?</h3>
+    <p>네. PocketHabit은 무료로 내려받아 사용할 수 있어요. 무료 버전에는 광고가 표시돼요. 프리미엄은 광고를 없애고 추가 기능을 열어 줘요. 한 번만 결제하면 되고 구독은 없어요.</p>
+    <h3>계정이 필요한가요?</h3>
+    <p>아니요. 회원가입도 로그인도 없어요. 습관 데이터는 휴대폰에만 저장돼요.</p>
+    <h3>하루를 놓치면 어떻게 되나요?</h3>
+    <p>연속 기록 보호가 연속 기록을 지켜 줘요. 놓친 날을 얼마나 허용할지는 주당 2일(입문)부터 한 달에 1일(어려움)까지 직접 정해요. 무료 버전에서는 짧은 동영상을 보고 보호를 켜고, 프리미엄에서는 광고 없이 사용할 수 있어요. 연속 기록이 이미 끊겼다면, 보호일이 남아 있는 동안 짧은 동영상으로 되살릴 수 있어요.</p>
+    <h3>새 휴대폰으로 습관을 옮기려면 어떻게 하나요?</h3>
+    <p>PocketHabit은 클라우드와 동기화하지 않고, 데이터는 안드로이드 자동 백업에도 포함되지 않아요. 설정에서 “데이터 내보내기”를 눌러 백업 파일을 저장하고, 새 휴대폰에 복사한 뒤 “데이터 가져오기”로 복원하세요. 가져오기를 하면 그 휴대폰에 있던 습관은 백업 내용으로 대체돼요.</p>
+    <h3>어떤 안드로이드 버전이 필요한가요?</h3>
+    <p>Android 8.0 이상이에요.</p>
+    <h3>아이폰에서도 쓸 수 있나요?</h3>
+    <p>아직은 아니에요. PocketHabit은 Google Play에서 안드로이드용으로 제공돼요.</p>
+    <h3>PocketHabit은 어떤 언어를 지원하나요?</h3>
+    <p>영어, 독일어, 스페인어, 프랑스어, 인도네시아어, 이탈리아어, 일본어, 한국어, 중국어(번체), 폴란드어, 포르투갈어(브라질), 러시아어, 튀르키예어를 지원해요. 앱은 휴대폰 언어를 자동으로 사용하고, 설정에서 바꿀 수도 있어요.</p>
   </section>
   <div class="outro">
     <p>여러분의 의견이 소중해요. 연락 주시면 앱을 더 좋게 만드는 데 큰 도움이 돼요.</p>
@@ -173,7 +303,7 @@
     <p>지금 다운로드하고 더 나은 나를 향한 첫걸음을 내디디세요.</p>
   </div>
 
-  <p class="cta"><a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=ko&amp;utm_source=website&amp;utm_campaign=site_ko">Google Play</a></p>
+  <p class="cta"><a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=ko&amp;utm_source=website&amp;utm_campaign=site_ko"><img src="../img/pockethabit-icon-96.webp" width="44" height="44" alt=""><span>Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></a></p>
 
   <section class="info">
     <h2>정보</h2>
@@ -186,5 +316,18 @@
 
   <footer>© 2026 drdmlbusiness</footer>
 </main>
+<div class="quick" data-quick>
+  <a class="quick-play" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=ko&amp;utm_source=website&amp;utm_campaign=site_ko" aria-label="Google Play" title="Google Play"><img src="../img/pockethabit-icon-96.webp" width="34" height="34" alt=""></a>
+  <a class="quick-top" href="#top" aria-label="맨 위로" title="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V6m0 0l-5.5 5.5M12 6l5.5 5.5"/></svg></a>
+</div>
+<script>
+  (function () {
+    var q = document.querySelector("[data-quick]"), b = document.querySelector(".hero .store");
+    if (!q || !b || !("IntersectionObserver" in window)) return;
+    new IntersectionObserver(function (en) {
+      q.classList.toggle("show", !en[0].isIntersecting && en[0].boundingClientRect.top < 0);
+    }).observe(b);
+  })();
+</script>
 </body>
 </html>

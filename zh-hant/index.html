@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PocketHabit: 習慣追蹤・養成打卡</title>
-<meta name="description" content="養成持久的好習慣：具備連續紀錄保護的習慣追蹤器，每日打卡，無需訂閱。">
+<title>PocketHabit – Android 習慣追蹤・養成打卡 App，無需訂閱</title>
+<meta name="description" content="免費的 Android 習慣追蹤器，具備連續紀錄保護、主畫面小工具，支援每日、每週和每月習慣。無需帳號，無需訂閱。">
 <link rel="canonical" href="https://drdmlbusiness.github.io/zh-hant/">
 <link rel="alternate" hreflang="de" href="https://drdmlbusiness.github.io/de/">
 <link rel="alternate" hreflang="en" href="https://drdmlbusiness.github.io/">
@@ -23,8 +23,8 @@
 <link rel="alternate" hreflang="x-default" href="https://drdmlbusiness.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PocketHabit">
-<meta property="og:title" content="PocketHabit: 習慣追蹤・養成打卡">
-<meta property="og:description" content="養成持久的好習慣：具備連續紀錄保護的習慣追蹤器，每日打卡，無需訂閱。">
+<meta property="og:title" content="PocketHabit – Android 習慣追蹤・養成打卡 App，無需訂閱">
+<meta property="og:description" content="免費的 Android 習慣追蹤器，具備連續紀錄保護、主畫面小工具，支援每日、每週和每月習慣。無需帳號，無需訂閱。">
 <meta property="og:url" content="https://drdmlbusiness.github.io/zh-hant/">
 <meta property="og:image" content="https://drdmlbusiness.github.io/feature-zh-hant.png">
 <meta property="og:image:width" content="1024">
@@ -54,6 +54,19 @@
   "inLanguage": "zh-Hant",
   "url": "https://drdmlbusiness.github.io/zh-hant/",
   "image": "https://drdmlbusiness.github.io/feature-zh-hant.png",
+  "screenshot": [
+    "https://drdmlbusiness.github.io/img/zh-hant/pockethabit-today-habit-list-800.webp",
+    "https://drdmlbusiness.github.io/img/zh-hant/pockethabit-streak-protection-800.webp",
+    "https://drdmlbusiness.github.io/img/zh-hant/pockethabit-daily-weekly-monthly-habits-800.webp",
+    "https://drdmlbusiness.github.io/img/zh-hant/pockethabit-monthly-statistics-800.webp",
+    "https://drdmlbusiness.github.io/img/zh-hant/pockethabit-achievements-800.webp",
+    "https://drdmlbusiness.github.io/img/zh-hant/pockethabit-color-themes-800.webp",
+    "https://drdmlbusiness.github.io/img/zh-hant/pockethabit-home-screen-widgets-800.webp",
+    "https://drdmlbusiness.github.io/img/zh-hant/pockethabit-reminders-800.webp",
+    "https://drdmlbusiness.github.io/img/zh-hant/pockethabit-tear-off-calendar-quotes-800.webp",
+    "https://drdmlbusiness.github.io/img/zh-hant/pockethabit-data-backup-export-800.webp",
+    "https://drdmlbusiness.github.io/img/zh-hant/pockethabit-premium-one-time-purchase-800.webp"
+  ],
   "operatingSystem": "Android",
   "applicationCategory": "HealthApplication",
   "installUrl": "https://play.google.com/store/apps/details?id=com.drdml.pockethabit",
@@ -71,7 +84,7 @@
 </script>
 </head>
 <body>
-<main>
+<main id="top">
   <nav aria-label="Language">
     <a href="../de/" hreflang="de" lang="de">Deutsch</a>
     <a href="../" hreflang="en" lang="en">English</a>
@@ -88,21 +101,32 @@
     <a href="../tr/" hreflang="tr" lang="tr">Türkçe</a>
   </nav>
 
-  <img class="hero" src="../feature-zh-hant.png" width="1024" height="500"
-       alt="PocketHabit – 養成持久的好習慣：具備連續紀錄保護的習慣追蹤器，每日打卡，無需訂閱。">
-
-  <h1>PocketHabit: 習慣追蹤・養成打卡</h1>
-  <p class="lead">養成持久的好習慣：具備連續紀錄保護的習慣追蹤器，每日打卡，無需訂閱。</p>
-  <a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=zh_TW&amp;utm_source=website&amp;utm_campaign=site_zh-hant">Google Play</a>
+  <header class="hero">
+    <img src="../feature-zh-hant.webp" width="1024" height="500" fetchpriority="high"
+         alt="PocketHabit – 養成持久的好習慣：具備連續紀錄保護的習慣追蹤器，每日打卡，無需訂閱。">
+    <h1>PocketHabit: 習慣追蹤・養成打卡</h1>
+    <p class="lead">養成持久的好習慣：具備連續紀錄保護的習慣追蹤器，每日打卡，無需訂閱。</p>
+    <a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=zh_TW&amp;utm_source=website&amp;utm_campaign=site_zh-hant"><img src="../img/pockethabit-icon-96.webp" width="44" height="44" alt=""><span>Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></a>
+  </header>
 
   <div class="intro">
     <p>想養成更好的習慣，卻總被生活打亂？PocketHabit 是一款讓你不必完美的習慣追蹤器。每天輕鬆打卡，一步步養成好習慣。</p>
   </div>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>新手也能輕鬆上手</h2>
     <p>不需要複雜的設定、不需要帳號，也不需要訂閱。打開應用程式，新增第一個習慣就能開始。簡短的入門導覽，讓你一分鐘內就能上手。</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/zh-hant/pockethabit-today-habit-list-400.webp"
+          srcset="../img/zh-hant/pockethabit-today-habit-list-400.webp 400w, ../img/zh-hant/pockethabit-today-habit-list-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 螢幕截圖：部分已打勾的每日習慣清單，以及連續 39 天的紀錄">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>沒有人是完美的</h2>
     <p>PocketHabit 獨特的連續紀錄保護明白，真正的改變需要時間。錯過一天，連續紀錄也不會馬上中斷，你有緩衝空間可以重回正軌。要多嚴格，由你決定：</p>
     <ul>
@@ -111,15 +135,33 @@
       <li>普通：每 14 天可錯過 1 天</li>
       <li>困難：每月可錯過 1 天</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/zh-hant/pockethabit-streak-protection-400.webp"
+          srcset="../img/zh-hant/pockethabit-streak-protection-400.webp 400w, ../img/zh-hant/pockethabit-streak-protection-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 螢幕截圖：選擇連續紀錄保護等級（入門、簡單、普通或困難）">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>主畫面小工具</h2>
     <ul>
       <li>今天：不必開啟應用程式，直接在主畫面勾選待完成的習慣</li>
       <li>進度（進階版）：連續紀錄、保護日、最近 7 天和下一個成就，一眼掌握</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/zh-hant/pockethabit-home-screen-widgets-400.webp"
+          srcset="../img/zh-hant/pockethabit-home-screen-widgets-400.webp 400w, ../img/zh-hant/pockethabit-home-screen-widgets-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 螢幕截圖：Android 主畫面上的「今天」和「進度」小工具">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>所有習慣，一個應用程式搞定</h2>
     <p>不論是每日例行公事、每週任務還是每月目標，PocketHabit 都能幫你管理：</p>
     <ul>
@@ -127,35 +169,98 @@
       <li>每週：選擇特定的星期</li>
       <li>每月：固定日期，或例如「每月第二個星期一」</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/zh-hant/pockethabit-daily-weekly-monthly-habits-400.webp"
+          srcset="../img/zh-hant/pockethabit-daily-weekly-monthly-habits-400.webp 400w, ../img/zh-hant/pockethabit-daily-weekly-monthly-habits-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 螢幕截圖：在指定星期進行的每週習慣，以及「每月第 2 個星期一」之類的每月習慣">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>適合你的提醒</h2>
     <p>不必為每個習慣分別設定提醒，只要開啟一個每日共用提醒即可。想要各自的時間？每個習慣也都能設定專屬提醒。</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/zh-hant/pockethabit-reminders-400.webp"
+          srcset="../img/zh-hant/pockethabit-reminders-400.webp 400w, ../img/zh-hant/pockethabit-reminders-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 螢幕截圖：習慣提醒通知與預設提醒時間">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>激勵你的統計</h2>
     <p>一眼看出你本週和本月的表現。詳細畫面會顯示完成熱度圖、完成率，以及你個人的最佳連續紀錄。</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/zh-hant/pockethabit-monthly-statistics-400.webp"
+          srcset="../img/zh-hant/pockethabit-monthly-statistics-400.webp 400w, ../img/zh-hant/pockethabit-monthly-statistics-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 螢幕截圖：每月完成率，附上以顏色標示每一天的日曆">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>讓你持續前進的里程碑</h2>
     <p>37 個成就為你的進步喝采：第一次連續 7 天、完美的一週和一個月，甚至是中斷後的重新出發。你還可以和朋友分享你的徽章。</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/zh-hant/pockethabit-achievements-400.webp"
+          srcset="../img/zh-hant/pockethabit-achievements-400.webp 400w, ../img/zh-hant/pockethabit-achievements-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 螢幕截圖：展示連續紀錄與完成次數徽章的成就展示櫃">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>每日一句，為你打氣</h2>
     <p>每天都從日曆紙的新一頁開始，240 則短句之一，陪你堅持下去。</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/zh-hant/pockethabit-tear-off-calendar-quotes-400.webp"
+          srcset="../img/zh-hant/pockethabit-tear-off-calendar-quotes-400.webp 400w, ../img/zh-hant/pockethabit-tear-off-calendar-quotes-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 螢幕截圖：印有今天日期和一句短語的日曆紙">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>你的應用程式，你的風格</h2>
     <p>多種色彩主題任你選擇，還能切換深色和淺色模式。</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/zh-hant/pockethabit-color-themes-400.webp"
+          srcset="../img/zh-hant/pockethabit-color-themes-400.webp 400w, ../img/zh-hant/pockethabit-color-themes-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 螢幕截圖：以三種顏色主題顯示的星期總覽">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>你的資料，由你掌控</h2>
     <ul>
       <li>將習慣匯出為備份檔案，在新手機上還原</li>
       <li>在封存區暫停習慣，統計資料會保留</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/zh-hant/pockethabit-data-backup-export-400.webp"
+          srcset="../img/zh-hant/pockethabit-data-backup-export-400.webp 400w, ../img/zh-hant/pockethabit-data-backup-export-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 螢幕截圖：可匯出、匯入和重設資料的設定畫面">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>進階版：一次付費，永久受益</h2>
     <p>沒有訂閱，沒有月費。升級一次，永久享有：</p>
     <ul>
@@ -166,6 +271,31 @@
       <li>不必看廣告即可使用連續紀錄保護</li>
       <li>包含所有未來的進階版功能</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/zh-hant/pockethabit-premium-one-time-purchase-400.webp"
+          srcset="../img/zh-hant/pockethabit-premium-one-time-purchase-400.webp 400w, ../img/zh-hant/pockethabit-premium-one-time-purchase-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit 螢幕截圖：一次購買的進階版及其優點">
+   </figure>
+  </section>
+  <section class="card faq">
+    <h2>常見問題</h2>
+    <h3>PocketHabit 是免費的嗎？</h3>
+    <p>是的。PocketHabit 可以免費下載和使用；免費版會顯示廣告。進階版會移除廣告並解鎖更多功能。只需一次購買，沒有訂閱。</p>
+    <h3>需要帳號嗎？</h3>
+    <p>不需要。不用註冊，也不用登入。你的習慣資料只會保存在你的手機上。</p>
+    <h3>錯過一天會怎樣？</h3>
+    <p>連續紀錄保護會守住你的連續紀錄。可以錯過幾天由你決定，從每週 2 天（入門）到每月 1 天（困難）。免費版只要看一段短片就能啟用保護；進階版則不需看廣告。如果連續紀錄已經中斷，只要還有保護日，就能用一段短片把它救回來。</p>
+    <h3>要怎麼把習慣移到新手機？</h3>
+    <p>PocketHabit 不會同步到雲端，你的資料也不包含在 Android 的自動備份中。請在「設定」中點選「匯出資料」儲存備份檔，複製到新手機後，再用「匯入資料」還原。匯入會取代該手機上的習慣。</p>
+    <h3>需要哪個 Android 版本？</h3>
+    <p>Android 8.0 或更新版本。</p>
+    <h3>PocketHabit 有 iPhone 版嗎？</h3>
+    <p>目前沒有。PocketHabit 在 Google Play 上提供 Android 版。</p>
+    <h3>PocketHabit 支援哪些語言？</h3>
+    <p>英文、德文、西班牙文、法文、印尼文、義大利文、日文、韓文、繁體中文、波蘭文、葡萄牙文（巴西）、俄文和土耳其文。App 會自動使用手機的語言，你也可以在「設定」中變更。</p>
   </section>
   <div class="outro">
     <p>你的意見很重要，歡迎與我們聯繫，一起讓應用程式變得更好。</p>
@@ -173,7 +303,7 @@
     <p>立即下載，朝更好的自己踏出第一步。</p>
   </div>
 
-  <p class="cta"><a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=zh_TW&amp;utm_source=website&amp;utm_campaign=site_zh-hant">Google Play</a></p>
+  <p class="cta"><a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=zh_TW&amp;utm_source=website&amp;utm_campaign=site_zh-hant"><img src="../img/pockethabit-icon-96.webp" width="44" height="44" alt=""><span>Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></a></p>
 
   <section class="info">
     <h2>資訊</h2>
@@ -186,5 +316,18 @@
 
   <footer>© 2026 drdmlbusiness</footer>
 </main>
+<div class="quick" data-quick>
+  <a class="quick-play" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=zh_TW&amp;utm_source=website&amp;utm_campaign=site_zh-hant" aria-label="Google Play" title="Google Play"><img src="../img/pockethabit-icon-96.webp" width="34" height="34" alt=""></a>
+  <a class="quick-top" href="#top" aria-label="回到頂端" title="回到頂端"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V6m0 0l-5.5 5.5M12 6l5.5 5.5"/></svg></a>
+</div>
+<script>
+  (function () {
+    var q = document.querySelector("[data-quick]"), b = document.querySelector(".hero .store");
+    if (!q || !b || !("IntersectionObserver" in window)) return;
+    new IntersectionObserver(function (en) {
+      q.classList.toggle("show", !en[0].isIntersecting && en[0].boundingClientRect.top < 0);
+    }).observe(b);
+  })();
+</script>
 </body>
 </html>

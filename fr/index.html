@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PocketHabit: Suivi d&#x27;habitudes</title>
-<meta name="description" content="Suivi d&#x27;habitudes avec protection de série — souple et sans abonnement.">
+<title>PocketHabit – Suivi d&#x27;habitudes pour Android, sans abonnement</title>
+<meta name="description" content="Suivi d&#x27;habitudes gratuit pour Android avec protection de série, widgets et habitudes quotidiennes, hebdomadaires et mensuelles. Sans compte, sans abonnement.">
 <link rel="canonical" href="https://drdmlbusiness.github.io/fr/">
 <link rel="alternate" hreflang="de" href="https://drdmlbusiness.github.io/de/">
 <link rel="alternate" hreflang="en" href="https://drdmlbusiness.github.io/">
@@ -23,8 +23,8 @@
 <link rel="alternate" hreflang="x-default" href="https://drdmlbusiness.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PocketHabit">
-<meta property="og:title" content="PocketHabit: Suivi d&#x27;habitudes">
-<meta property="og:description" content="Suivi d&#x27;habitudes avec protection de série — souple et sans abonnement.">
+<meta property="og:title" content="PocketHabit – Suivi d&#x27;habitudes pour Android, sans abonnement">
+<meta property="og:description" content="Suivi d&#x27;habitudes gratuit pour Android avec protection de série, widgets et habitudes quotidiennes, hebdomadaires et mensuelles. Sans compte, sans abonnement.">
 <meta property="og:url" content="https://drdmlbusiness.github.io/fr/">
 <meta property="og:image" content="https://drdmlbusiness.github.io/feature-fr.png">
 <meta property="og:image:width" content="1024">
@@ -54,6 +54,19 @@
   "inLanguage": "fr",
   "url": "https://drdmlbusiness.github.io/fr/",
   "image": "https://drdmlbusiness.github.io/feature-fr.png",
+  "screenshot": [
+    "https://drdmlbusiness.github.io/img/fr/pockethabit-today-habit-list-800.webp",
+    "https://drdmlbusiness.github.io/img/fr/pockethabit-streak-protection-800.webp",
+    "https://drdmlbusiness.github.io/img/fr/pockethabit-daily-weekly-monthly-habits-800.webp",
+    "https://drdmlbusiness.github.io/img/fr/pockethabit-monthly-statistics-800.webp",
+    "https://drdmlbusiness.github.io/img/fr/pockethabit-achievements-800.webp",
+    "https://drdmlbusiness.github.io/img/fr/pockethabit-color-themes-800.webp",
+    "https://drdmlbusiness.github.io/img/fr/pockethabit-home-screen-widgets-800.webp",
+    "https://drdmlbusiness.github.io/img/fr/pockethabit-reminders-800.webp",
+    "https://drdmlbusiness.github.io/img/fr/pockethabit-tear-off-calendar-quotes-800.webp",
+    "https://drdmlbusiness.github.io/img/fr/pockethabit-data-backup-export-800.webp",
+    "https://drdmlbusiness.github.io/img/fr/pockethabit-premium-one-time-purchase-800.webp"
+  ],
   "operatingSystem": "Android",
   "applicationCategory": "HealthApplication",
   "installUrl": "https://play.google.com/store/apps/details?id=com.drdml.pockethabit",
@@ -71,7 +84,7 @@
 </script>
 </head>
 <body>
-<main>
+<main id="top">
   <nav aria-label="Language">
     <a href="../de/" hreflang="de" lang="de">Deutsch</a>
     <a href="../" hreflang="en" lang="en">English</a>
@@ -88,21 +101,32 @@
     <a href="../tr/" hreflang="tr" lang="tr">Türkçe</a>
   </nav>
 
-  <img class="hero" src="../feature-fr.png" width="1024" height="500"
-       alt="PocketHabit – Suivi d&#x27;habitudes avec protection de série — souple et sans abonnement.">
-
-  <h1>PocketHabit: Suivi d&#x27;habitudes</h1>
-  <p class="lead">Suivi d&#x27;habitudes avec protection de série — souple et sans abonnement.</p>
-  <a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=fr&amp;utm_source=website&amp;utm_campaign=site_fr">Google Play</a>
+  <header class="hero">
+    <img src="../feature-fr.webp" width="1024" height="500" fetchpriority="high"
+         alt="PocketHabit – Suivi d&#x27;habitudes avec protection de série — souple et sans abonnement.">
+    <h1>PocketHabit: Suivi d&#x27;habitudes</h1>
+    <p class="lead">Suivi d&#x27;habitudes avec protection de série — souple et sans abonnement.</p>
+    <a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=fr&amp;utm_source=website&amp;utm_campaign=site_fr"><img src="../img/pockethabit-icon-96.webp" width="44" height="44" alt=""><span>Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></a>
+  </header>
 
   <div class="intro">
     <p>Vous voulez prendre de meilleures habitudes, mais la vie s&#x27;en mêle sans cesse ? PocketHabit est le suivi d&#x27;habitudes qui vous laisse le droit d&#x27;être humain.</p>
   </div>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>CONÇU POUR LES DÉBUTANTS</h2>
     <p>Pas de configuration compliquée. Pas de compte. Pas d&#x27;abonnement. Ouvrez simplement l&#x27;application, ajoutez votre première habitude et lancez-vous. Une courte introduction vous permet de démarrer en moins d&#x27;une minute.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/fr/pockethabit-today-habit-list-400.webp"
+          srcset="../img/fr/pockethabit-today-habit-list-400.webp 400w, ../img/fr/pockethabit-today-habit-list-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="Capture d&#x27;écran de PocketHabit : liste d&#x27;habitudes quotidiennes, certaines cochées, avec une série de 39 jours">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>PERSONNE N&#x27;EST PARFAIT</h2>
     <p>La protection de série unique de PocketHabit sait qu&#x27;un vrai changement prend du temps. Si vous manquez un jour, votre série ne s&#x27;interrompt pas aussitôt : vous disposez d&#x27;une marge qui vous aide à reprendre le rythme. C&#x27;est vous qui décidez de votre niveau d&#x27;exigence :</p>
     <ul>
@@ -111,15 +135,33 @@
       <li>Normal : 1 jour manqué par 14 jours</li>
       <li>Difficile : 1 jour manqué par mois</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/fr/pockethabit-streak-protection-400.webp"
+          srcset="../img/fr/pockethabit-streak-protection-400.webp 400w, ../img/fr/pockethabit-streak-protection-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="Capture d&#x27;écran de PocketHabit : choix du niveau de protection de série – Débutant, Facile, Normal ou Difficile">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>DES WIDGETS POUR VOTRE ÉCRAN D&#x27;ACCUEIL</h2>
     <ul>
       <li>Aujourd&#x27;hui : cochez vos habitudes à faire directement sur l&#x27;écran d&#x27;accueil, sans ouvrir l&#x27;application</li>
       <li>Progression (Premium) : votre série, vos jours de protection, les 7 derniers jours et votre prochain succès en un coup d&#x27;œil</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/fr/pockethabit-home-screen-widgets-400.webp"
+          srcset="../img/fr/pockethabit-home-screen-widgets-400.webp 400w, ../img/fr/pockethabit-home-screen-widgets-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="Capture d&#x27;écran de PocketHabit : widgets « Aujourd&#x27;hui » et « Progression » sur un écran d&#x27;accueil Android">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>TOUTES VOS HABITUDES, UNE SEULE APP</h2>
     <p>Qu&#x27;il s&#x27;agisse de routines quotidiennes, de tâches hebdomadaires ou d&#x27;objectifs mensuels, PocketHabit gère tout :</p>
     <ul>
@@ -127,35 +169,98 @@
       <li>Hebdomadaire : choisissez des jours précis de la semaine</li>
       <li>Mensuel : une date fixe ou, par exemple, « chaque 2e lundi du mois »</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/fr/pockethabit-daily-weekly-monthly-habits-400.webp"
+          srcset="../img/fr/pockethabit-daily-weekly-monthly-habits-400.webp 400w, ../img/fr/pockethabit-daily-weekly-monthly-habits-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="Capture d&#x27;écran de PocketHabit : habitudes hebdomadaires les jours choisis et une habitude mensuelle, par ex. chaque 2e lundi">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>DES RAPPELS QUI VOUS CONVIENNENT</h2>
     <p>Au lieu de régler un rappel pour chaque habitude, activez un rappel quotidien global. Vous préférez des horaires individuels ? Chaque habitude peut avoir son propre rappel.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/fr/pockethabit-reminders-400.webp"
+          srcset="../img/fr/pockethabit-reminders-400.webp 400w, ../img/fr/pockethabit-reminders-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="Capture d&#x27;écran de PocketHabit : notification de rappel pour une habitude et l&#x27;heure de rappel par défaut">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>DES STATISTIQUES QUI MOTIVENT</h2>
     <p>Voyez d&#x27;un coup d&#x27;œil comment se sont passés votre semaine et votre mois. La vue détaillée affiche une carte de chaleur des habitudes accomplies, votre taux de réussite et votre meilleure série personnelle.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/fr/pockethabit-monthly-statistics-400.webp"
+          srcset="../img/fr/pockethabit-monthly-statistics-400.webp 400w, ../img/fr/pockethabit-monthly-statistics-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="Capture d&#x27;écran de PocketHabit : taux de réussite mensuel avec un calendrier en couleurs pour chaque jour">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>DES ÉTAPES QUI MOTIVENT</h2>
     <p>37 succès récompensent vos progrès : première série de 7 jours, semaines et mois parfaits, et même votre retour après une pause. Vous pouvez partager vos badges avec vos amis.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/fr/pockethabit-achievements-400.webp"
+          srcset="../img/fr/pockethabit-achievements-400.webp 400w, ../img/fr/pockethabit-achievements-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="Capture d&#x27;écran de PocketHabit : vitrine des succès avec des badges pour les séries et les habitudes accomplies">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>VOTRE DOSE QUOTIDIENNE DE MOTIVATION</h2>
     <p>Chaque journée commence par une page de votre éphéméride : l&#x27;une des 240 courtes citations pour vous aider à persévérer.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/fr/pockethabit-tear-off-calendar-quotes-400.webp"
+          srcset="../img/fr/pockethabit-tear-off-calendar-quotes-400.webp 400w, ../img/fr/pockethabit-tear-off-calendar-quotes-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="Capture d&#x27;écran de PocketHabit : page d&#x27;éphéméride avec la date du jour et une courte citation">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>VOTRE APP, VOTRE STYLE</h2>
     <p>Choisissez parmi plusieurs thèmes de couleur et passez du mode sombre au mode clair.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/fr/pockethabit-color-themes-400.webp"
+          srcset="../img/fr/pockethabit-color-themes-400.webp 400w, ../img/fr/pockethabit-color-themes-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="Capture d&#x27;écran de PocketHabit : vue d&#x27;ensemble par jour dans trois thèmes de couleur différents">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>VOS DONNÉES, SOUS VOTRE CONTRÔLE</h2>
     <ul>
       <li>Exportez vos habitudes en fichier de sauvegarde et restaurez-les sur un nouveau téléphone</li>
       <li>Mettez des habitudes en pause dans l&#x27;archive : leurs statistiques sont conservées</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/fr/pockethabit-data-backup-export-400.webp"
+          srcset="../img/fr/pockethabit-data-backup-export-400.webp 400w, ../img/fr/pockethabit-data-backup-export-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="Capture d&#x27;écran de PocketHabit : paramètres pour exporter, importer et réinitialiser les données">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>PREMIUM : PAYEZ UNE FOIS, PROFITEZ POUR TOUJOURS</h2>
     <p>Pas d&#x27;abonnement. Pas de frais mensuels. Passez à Premium une fois et profitez-en pour toujours :</p>
     <ul>
@@ -166,6 +271,31 @@
       <li>Protection de série sans regarder de publicités</li>
       <li>Toutes les futures fonctions Premium incluses</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/fr/pockethabit-premium-one-time-purchase-400.webp"
+          srcset="../img/fr/pockethabit-premium-one-time-purchase-400.webp 400w, ../img/fr/pockethabit-premium-one-time-purchase-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="Capture d&#x27;écran de PocketHabit : Premium en achat unique avec ses avantages">
+   </figure>
+  </section>
+  <section class="card faq">
+    <h2>QUESTIONS FRÉQUENTES</h2>
+    <h3>PocketHabit est-il gratuit ?</h3>
+    <p>Oui. Vous pouvez télécharger et utiliser PocketHabit gratuitement ; la version gratuite affiche des publicités. Premium supprime les publicités et débloque des fonctions supplémentaires. C&#x27;est un achat unique : il n&#x27;y a pas d&#x27;abonnement.</p>
+    <h3>Ai-je besoin d&#x27;un compte ?</h3>
+    <p>Non. Pas d&#x27;inscription ni de connexion. Les données de vos habitudes restent sur votre téléphone.</p>
+    <h3>Que se passe-t-il si je manque un jour ?</h3>
+    <p>La protection de série maintient votre série en vie. Vous choisissez combien de jours manqués sont autorisés : de 2 par semaine (Débutant) à 1 par mois (Difficile). Dans la version gratuite, vous activez la protection en regardant une courte vidéo ; avec Premium, cela fonctionne sans publicité. Si votre série est déjà rompue, vous pouvez la sauver avec une courte vidéo tant qu&#x27;il vous reste des jours de protection.</p>
+    <h3>Comment transférer mes habitudes sur un nouveau téléphone ?</h3>
+    <p>PocketHabit ne se synchronise pas avec un cloud, et vos données ne font pas partie de la sauvegarde automatique d&#x27;Android. Dans les Paramètres, touchez « Exporter » pour enregistrer un fichier de sauvegarde, copiez-le sur votre nouveau téléphone et restaurez-le avec « Importer ». L&#x27;importation remplace les habitudes de ce téléphone.</p>
+    <h3>Quelle version d&#x27;Android me faut-il ?</h3>
+    <p>Android 8.0 ou une version plus récente.</p>
+    <h3>PocketHabit est-il disponible sur iPhone ?</h3>
+    <p>Pas pour le moment. PocketHabit est disponible pour Android sur Google Play.</p>
+    <h3>Dans quelles langues PocketHabit est-il disponible ?</h3>
+    <p>Anglais, allemand, espagnol, français, indonésien, italien, japonais, coréen, chinois traditionnel, polonais, portugais (Brésil), russe et turc. L&#x27;application utilise automatiquement la langue de votre téléphone ; vous pouvez aussi la changer dans les Paramètres.</p>
   </section>
   <div class="outro">
     <p>Votre avis compte : contactez-nous et aidez à améliorer l&#x27;application.</p>
@@ -173,7 +303,7 @@
     <p>Téléchargez maintenant et faites le premier pas vers la meilleure version de vous-même.</p>
   </div>
 
-  <p class="cta"><a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=fr&amp;utm_source=website&amp;utm_campaign=site_fr">Google Play</a></p>
+  <p class="cta"><a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=fr&amp;utm_source=website&amp;utm_campaign=site_fr"><img src="../img/pockethabit-icon-96.webp" width="44" height="44" alt=""><span>Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></a></p>
 
   <section class="info">
     <h2>Informations</h2>
@@ -186,5 +316,18 @@
 
   <footer>© 2026 drdmlbusiness</footer>
 </main>
+<div class="quick" data-quick>
+  <a class="quick-play" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=fr&amp;utm_source=website&amp;utm_campaign=site_fr" aria-label="Google Play" title="Google Play"><img src="../img/pockethabit-icon-96.webp" width="34" height="34" alt=""></a>
+  <a class="quick-top" href="#top" aria-label="Retour en haut" title="Retour en haut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V6m0 0l-5.5 5.5M12 6l5.5 5.5"/></svg></a>
+</div>
+<script>
+  (function () {
+    var q = document.querySelector("[data-quick]"), b = document.querySelector(".hero .store");
+    if (!q || !b || !("IntersectionObserver" in window)) return;
+    new IntersectionObserver(function (en) {
+      q.classList.toggle("show", !en[0].isIntersecting && en[0].boundingClientRect.top < 0);
+    }).observe(b);
+  })();
+</script>
 </body>
 </html>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PocketHabit: Alışkanlık Takibi</title>
-<meta name="description" content="Kalıcı alışkanlıklar edin — seri korumalı alışkanlık takibi, abonelik yok.">
+<title>PocketHabit – Android için Alışkanlık Takibi, Abonelik Yok</title>
+<meta name="description" content="Seri koruması, ana ekran widget&#x27;ları ve günlük, haftalık ve aylık alışkanlıklarla Android için ücretsiz alışkanlık takibi. Hesap yok. Abonelik yok.">
 <link rel="canonical" href="https://drdmlbusiness.github.io/tr/">
 <link rel="alternate" hreflang="de" href="https://drdmlbusiness.github.io/de/">
 <link rel="alternate" hreflang="en" href="https://drdmlbusiness.github.io/">
@@ -23,8 +23,8 @@
 <link rel="alternate" hreflang="x-default" href="https://drdmlbusiness.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PocketHabit">
-<meta property="og:title" content="PocketHabit: Alışkanlık Takibi">
-<meta property="og:description" content="Kalıcı alışkanlıklar edin — seri korumalı alışkanlık takibi, abonelik yok.">
+<meta property="og:title" content="PocketHabit – Android için Alışkanlık Takibi, Abonelik Yok">
+<meta property="og:description" content="Seri koruması, ana ekran widget&#x27;ları ve günlük, haftalık ve aylık alışkanlıklarla Android için ücretsiz alışkanlık takibi. Hesap yok. Abonelik yok.">
 <meta property="og:url" content="https://drdmlbusiness.github.io/tr/">
 <meta property="og:image" content="https://drdmlbusiness.github.io/feature-tr.png">
 <meta property="og:image:width" content="1024">
@@ -54,6 +54,19 @@
   "inLanguage": "tr",
   "url": "https://drdmlbusiness.github.io/tr/",
   "image": "https://drdmlbusiness.github.io/feature-tr.png",
+  "screenshot": [
+    "https://drdmlbusiness.github.io/img/tr/pockethabit-today-habit-list-800.webp",
+    "https://drdmlbusiness.github.io/img/tr/pockethabit-streak-protection-800.webp",
+    "https://drdmlbusiness.github.io/img/tr/pockethabit-daily-weekly-monthly-habits-800.webp",
+    "https://drdmlbusiness.github.io/img/tr/pockethabit-monthly-statistics-800.webp",
+    "https://drdmlbusiness.github.io/img/tr/pockethabit-achievements-800.webp",
+    "https://drdmlbusiness.github.io/img/tr/pockethabit-color-themes-800.webp",
+    "https://drdmlbusiness.github.io/img/tr/pockethabit-home-screen-widgets-800.webp",
+    "https://drdmlbusiness.github.io/img/tr/pockethabit-reminders-800.webp",
+    "https://drdmlbusiness.github.io/img/tr/pockethabit-tear-off-calendar-quotes-800.webp",
+    "https://drdmlbusiness.github.io/img/tr/pockethabit-data-backup-export-800.webp",
+    "https://drdmlbusiness.github.io/img/tr/pockethabit-premium-one-time-purchase-800.webp"
+  ],
   "operatingSystem": "Android",
   "applicationCategory": "HealthApplication",
   "installUrl": "https://play.google.com/store/apps/details?id=com.drdml.pockethabit",
@@ -71,7 +84,7 @@
 </script>
 </head>
 <body>
-<main>
+<main id="top">
   <nav aria-label="Language">
     <a href="../de/" hreflang="de" lang="de">Deutsch</a>
     <a href="../" hreflang="en" lang="en">English</a>
@@ -88,21 +101,32 @@
     <a href="../tr/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a>
   </nav>
 
-  <img class="hero" src="../feature-tr.png" width="1024" height="500"
-       alt="PocketHabit – Kalıcı alışkanlıklar edin — seri korumalı alışkanlık takibi, abonelik yok.">
-
-  <h1>PocketHabit: Alışkanlık Takibi</h1>
-  <p class="lead">Kalıcı alışkanlıklar edin — seri korumalı alışkanlık takibi, abonelik yok.</p>
-  <a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=tr&amp;utm_source=website&amp;utm_campaign=site_tr">Google Play</a>
+  <header class="hero">
+    <img src="../feature-tr.webp" width="1024" height="500" fetchpriority="high"
+         alt="PocketHabit – Kalıcı alışkanlıklar edin — seri korumalı alışkanlık takibi, abonelik yok.">
+    <h1>PocketHabit: Alışkanlık Takibi</h1>
+    <p class="lead">Kalıcı alışkanlıklar edin — seri korumalı alışkanlık takibi, abonelik yok.</p>
+    <a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=tr&amp;utm_source=website&amp;utm_campaign=site_tr"><img src="../img/pockethabit-icon-96.webp" width="44" height="44" alt=""><span>Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></a>
+  </header>
 
   <div class="intro">
     <p>Daha iyi alışkanlıklar edinmek istiyorsun ama hayat sürekli araya mı giriyor? PocketHabit, sana insan olma payı bırakan alışkanlık takibi uygulaması.</p>
   </div>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>YENİ BAŞLAYANLAR İÇİN</h2>
     <p>Karmaşık kurulum yok. Hesap yok. Abonelik yok. Uygulamayı aç, ilk alışkanlığını ekle ve başla. Kısa bir tanıtım sayesinde bir dakikadan kısa sürede hazırsın.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/tr/pockethabit-today-habit-list-400.webp"
+          srcset="../img/tr/pockethabit-today-habit-list-400.webp 400w, ../img/tr/pockethabit-today-habit-list-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit ekran görüntüsü: bazıları işaretlenmiş günlük alışkanlık listesi ve 39 günlük seri">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>KİMSE MÜKEMMEL DEĞİL</h2>
     <p>PocketHabit&#x27;in eşsiz seri koruması, gerçek değişimin zaman aldığını bilir. Bir günü kaçırırsan serin hemen bozulmaz – yoluna geri dönmen için bir payın olur. Ne kadar katı olacağına sen karar verirsin:</p>
     <ul>
@@ -111,15 +135,33 @@
       <li>Normal: 14 günde 1 kaçırılan gün</li>
       <li>Zor: Ayda 1 kaçırılan gün</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/tr/pockethabit-streak-protection-400.webp"
+          srcset="../img/tr/pockethabit-streak-protection-400.webp 400w, ../img/tr/pockethabit-streak-protection-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit ekran görüntüsü: seri koruması seviyesini seçme – Başlangıç, Kolay, Normal veya Zor">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>ANA EKRAN WIDGET&#x27;LARI</h2>
     <ul>
       <li>Bugün: Yaklaşan alışkanlıklarını uygulamayı açmadan doğrudan ana ekrandan işaretle</li>
       <li>İlerleme (Premium): Serin, koruma günlerin, son 7 gün ve bir sonraki başarın bir bakışta</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/tr/pockethabit-home-screen-widgets-400.webp"
+          srcset="../img/tr/pockethabit-home-screen-widgets-400.webp 400w, ../img/tr/pockethabit-home-screen-widgets-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit ekran görüntüsü: Android ana ekranında “Bugün” ve “İlerleme” widget&#x27;ları">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>TÜM ALIŞKANLIKLARIN TEK UYGULAMADA</h2>
     <p>Günlük rutinler, haftalık görevler ya da aylık hedefler – PocketHabit hepsini yönetir:</p>
     <ul>
@@ -127,35 +169,98 @@
       <li>Haftalık: Belirli günleri seç</li>
       <li>Aylık: Sabit bir tarih veya örneğin “her ayın 2. pazartesi günü”</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/tr/pockethabit-daily-weekly-monthly-habits-400.webp"
+          srcset="../img/tr/pockethabit-daily-weekly-monthly-habits-400.webp 400w, ../img/tr/pockethabit-daily-weekly-monthly-habits-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit ekran görüntüsü: seçilen günlerde haftalık alışkanlıklar ve örneğin her ayın 2. pazartesisi gibi aylık bir alışkanlık">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>SANA UYGUN HATIRLATICILAR</h2>
     <p>Her alışkanlık için ayrı hatırlatıcı kurmak yerine tek bir genel günlük hatırlatıcıyı aç. Ayrı saatler mi tercih edersin? Her alışkanlığa kendi hatırlatıcısını da verebilirsin.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/tr/pockethabit-reminders-400.webp"
+          srcset="../img/tr/pockethabit-reminders-400.webp 400w, ../img/tr/pockethabit-reminders-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit ekran görüntüsü: bir alışkanlık için hatırlatma bildirimi ve varsayılan hatırlatma saati">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>MOTİVE EDEN İSTATİSTİKLER</h2>
     <p>Bu hafta ve bu ay nasıl gittiğini bir bakışta gör. Ayrıntı ekranında tamamlamalarının ısı haritası, tamamlama oranın ve kişisel en iyi serin yer alır.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/tr/pockethabit-monthly-statistics-400.webp"
+          srcset="../img/tr/pockethabit-monthly-statistics-400.webp 400w, ../img/tr/pockethabit-monthly-statistics-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit ekran görüntüsü: her günü renkle gösteren takvimle aylık tamamlama oranı">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>DEVAM ETTİREN KİLOMETRE TAŞLARI</h2>
     <p>37 başarı ilerlemeni ödüllendirir: ilk 7 günlük serin, mükemmel haftalar ve aylar, hatta bir aradan sonraki geri dönüşün. Rozetlerini arkadaşlarınla paylaşabilirsin.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/tr/pockethabit-achievements-400.webp"
+          srcset="../img/tr/pockethabit-achievements-400.webp 400w, ../img/tr/pockethabit-achievements-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit ekran görüntüsü: seriler ve tamamlanan alışkanlıklar için rozetlerle başarı vitrini">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>GÜNLÜK MOTİVASYON DOZUN</h2>
     <p>Her gün takviminden yeni bir yaprakla başlar – devam etmene yardımcı olacak 240 kısa sözden biri.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/tr/pockethabit-tear-off-calendar-quotes-400.webp"
+          srcset="../img/tr/pockethabit-tear-off-calendar-quotes-400.webp 400w, ../img/tr/pockethabit-tear-off-calendar-quotes-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit ekran görüntüsü: bugünün tarihi ve kısa bir sözle yaprak takvim sayfası">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>SENİN UYGULAMAN, SENİN TARZIN</h2>
     <p>Birçok renk teması arasından seç, Karanlık ve Açık Mod arasında geçiş yap.</p>
+   </div>
+   <figure class="shot">
+     <img src="../img/tr/pockethabit-color-themes-400.webp"
+          srcset="../img/tr/pockethabit-color-themes-400.webp 400w, ../img/tr/pockethabit-color-themes-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit ekran görüntüsü: üç farklı renk temasında haftanın günlerine göre özet">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>VERİLERİN SENİN KONTROLÜNDE</h2>
     <ul>
       <li>Alışkanlıklarını yedek dosyası olarak dışa aktar ve yeni telefonunda geri yükle</li>
       <li>Alışkanlıkları arşivde duraklat – istatistikleri korunur</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/tr/pockethabit-data-backup-export-400.webp"
+          srcset="../img/tr/pockethabit-data-backup-export-400.webp 400w, ../img/tr/pockethabit-data-backup-export-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit ekran görüntüsü: verileri dışa aktarma, içe aktarma ve sıfırlama ayarları">
+   </figure>
   </section>
-  <section>
+  <section class="card has-shot">
+   <div class="text">
     <h2>PREMIUM: BİR KEZ ÖDE, HEP YARARLAN</h2>
     <p>Abonelik yok. Aylık ücret yok. Bir kez yükselt ve hep keyfini çıkar:</p>
     <ul>
@@ -166,6 +271,31 @@
       <li>Reklam izlemeden seri koruması</li>
       <li>Gelecekteki tüm Premium özellikleri dahil</li>
     </ul>
+   </div>
+   <figure class="shot">
+     <img src="../img/tr/pockethabit-premium-one-time-purchase-400.webp"
+          srcset="../img/tr/pockethabit-premium-one-time-purchase-400.webp 400w, ../img/tr/pockethabit-premium-one-time-purchase-800.webp 800w"
+          sizes="(max-width: 760px) min(260px, 75vw), 260px"
+          width="400" height="711" loading="lazy" decoding="async"
+          alt="PocketHabit ekran görüntüsü: avantajlarıyla birlikte tek seferlik satın alma olarak Premium">
+   </figure>
+  </section>
+  <section class="card faq">
+    <h2>SIKÇA SORULAN SORULAR</h2>
+    <h3>PocketHabit ücretsiz mi?</h3>
+    <p>Evet. PocketHabit&#x27;i ücretsiz indirip kullanabilirsin; ücretsiz sürümde reklam gösterilir. Premium reklamları kaldırır ve ek özelliklerin kilidini açar. Tek seferlik bir satın almadır – abonelik yoktur.</p>
+    <h3>Hesap gerekiyor mu?</h3>
+    <p>Hayır. Kayıt ya da giriş yok. Alışkanlık verilerin telefonunda kalır.</p>
+    <h3>Bir günü kaçırırsam ne olur?</h3>
+    <p>Seri koruması serini canlı tutar. Kaç günü kaçırmana izin verileceğine sen karar verirsin – haftada 2 günden (Başlangıç) ayda 1 güne (Zor) kadar. Ücretsiz sürümde korumayı kısa bir video izleyerek etkinleştirirsin; Premium ile reklamsız çalışır. Serin zaten bozulduysa, koruma günün kaldığı sürece kısa bir videoyla kurtarabilirsin.</p>
+    <h3>Alışkanlıklarımı yeni bir telefona nasıl taşırım?</h3>
+    <p>PocketHabit bir buluta senkronize olmaz ve verilerin Android&#x27;in otomatik yedeklemesine dahil değildir. Ayarlar&#x27;da “Verileri dışa aktar”a dokunarak bir yedek dosyası kaydet, onu yeni telefonuna kopyala ve orada “Verileri içe aktar” ile geri yükle. İçe aktarma, o telefondaki alışkanlıkların yerini alır.</p>
+    <h3>Hangi Android sürümü gerekiyor?</h3>
+    <p>Android 8.0 veya daha yenisi.</p>
+    <h3>PocketHabit iPhone için var mı?</h3>
+    <p>Şu an için yok. PocketHabit, Google Play&#x27;de Android için sunulur.</p>
+    <h3>PocketHabit hangi dilleri destekliyor?</h3>
+    <p>İngilizce, Almanca, İspanyolca, Fransızca, Endonezce, İtalyanca, Japonca, Korece, Geleneksel Çince, Lehçe, Portekizce (Brezilya), Rusça ve Türkçe. Uygulama telefonunun dilini otomatik olarak kullanır; dili Ayarlar&#x27;dan da değiştirebilirsin.</p>
   </section>
   <div class="outro">
     <p>Geri bildirimin önemli – bize ulaş ve uygulamayı daha iyi hale getirmemize yardım et.</p>
@@ -173,7 +303,7 @@
     <p>Şimdi indir ve kendinin en iyi haline doğru ilk adımı at.</p>
   </div>
 
-  <p class="cta"><a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=tr&amp;utm_source=website&amp;utm_campaign=site_tr">Google Play</a></p>
+  <p class="cta"><a class="store" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=tr&amp;utm_source=website&amp;utm_campaign=site_tr"><img src="../img/pockethabit-icon-96.webp" width="44" height="44" alt=""><span>Google Play</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></a></p>
 
   <section class="info">
     <h2>Bilgi</h2>
@@ -186,5 +316,18 @@
 
   <footer>© 2026 drdmlbusiness</footer>
 </main>
+<div class="quick" data-quick>
+  <a class="quick-play" href="https://play.google.com/store/apps/details?id=com.drdml.pockethabit&amp;hl=tr&amp;utm_source=website&amp;utm_campaign=site_tr" aria-label="Google Play" title="Google Play"><img src="../img/pockethabit-icon-96.webp" width="34" height="34" alt=""></a>
+  <a class="quick-top" href="#top" aria-label="Başa dön" title="Başa dön"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V6m0 0l-5.5 5.5M12 6l5.5 5.5"/></svg></a>
+</div>
+<script>
+  (function () {
+    var q = document.querySelector("[data-quick]"), b = document.querySelector(".hero .store");
+    if (!q || !b || !("IntersectionObserver" in window)) return;
+    new IntersectionObserver(function (en) {
+      q.classList.toggle("show", !en[0].isIntersecting && en[0].boundingClientRect.top < 0);
+    }).observe(b);
+  })();
+</script>
 </body>
 </html>
